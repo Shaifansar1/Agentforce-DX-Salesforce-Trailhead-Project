@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Entrance_Score_Should_Not_Be_Null</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISBLANK(Entrance_Score__c) &amp;&amp;  RecordType.DeveloperName == &apos;Fresher&apos;</errorConditionFormula>
+    <errorMessage>Please populate your Entrance score</errorMessage>
+</ValidationRule>

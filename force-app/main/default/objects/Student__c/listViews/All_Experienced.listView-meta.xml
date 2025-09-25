@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Experienced</fullName>
+    <columns>NAME</columns>
+    <columns>Class__c</columns>
+    <columns>Name__c</columns>
+    <columns>RECORDTYPE</columns>
+    <columns>Salesforce_Role__c</columns>
+    <columns>Weekdays__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Student__c.Experience</value>
+    </filters>
+    <label>All Experienced</label>
+</ListView>
